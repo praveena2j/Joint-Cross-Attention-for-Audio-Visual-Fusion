@@ -4,6 +4,8 @@ Code for our paper "Audio–Visual Fusion for Emotion Recognition in the Valence
 > **Related work · CVPR Workshops 2025**
 > For a follow-up on weak audio–visual complementarity, [GRJCA and HGRJCA](https://praveena2j.github.io/grjca/) learn how much information to retain from the input and each attention step. [Try both PyTorch blocks on CPU](https://github.com/praveena2j/ABAW8#try-both-blocks-on-cpu).
 
+The companion [IEEE TAFFC review guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis/blob/main/guide/action-units.md) explains how to check annotation budgets, splits and metrics before comparing facial models.
+
 ## Citation
 
 If you find this code useful for your research, please cite our paper.
